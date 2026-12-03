@@ -1,0 +1,17 @@
+
+# Private configuration and database credentials
+config/config.php
+config/database.php
+customer/config/config.php
+customer/config/database.php
+
+# Database backups
+database.sql
+database_hosting.sql
+
+# Uploaded user content
+uploads/properties/*
+
+# Temporary files
+*.log
+.DS_Store
